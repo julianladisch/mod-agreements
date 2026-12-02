@@ -61,7 +61,7 @@ services:
   minio:
     container_name: minio_tests
     hostname: minio
-    image: docker.libsdev.k-int.com/knowledgeintegration/cicd-minio-folio:v2
+    image: cgr.dev/chainguard/minio:latest
     volumes:
       - minio_data:/data
     ports:
